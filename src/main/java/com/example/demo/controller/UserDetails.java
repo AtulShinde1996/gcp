@@ -16,6 +16,7 @@ public class UserDetails {
 	@GetMapping("/details")
 	public ResponseEntity<Map<String, String>> getUserList(){
 		Map<String, String> map=new LinkedHashMap<>();
+		map.put("Gunjan", "Manager");
 		map.put("Atul", "Backend Developer+DevOps+Cloud");
 		map.put("Rahul", "React js");
 		return new ResponseEntity<Map<String,String>>(map,HttpStatus.OK);
